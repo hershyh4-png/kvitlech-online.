@@ -17,3 +17,12 @@ V6: Draw card — keep same bet is the primary action. Optional raise controls a
 Default opening virtual balance is $10,000 for each player and the computer banker. Host can change it before the first round. Wins and losses transfer the final stake between player and banker. Balances carry over between rounds, can be negative, and reset when the room/server expires. Human banker uses their own running balance.
 
 A player bust immediately ends their turn and transfers their final stake to the bank. Settlement skips already-paid busts.
+
+## v9
+Shared final round results display exact signed winnings/losses, final balances and the revealed banker hand. Results are held until the next round.
+
+## v10
+Banker pays only winning players; losing bets are collected, never paid out. Final results show total collected and total paid separately.
+
+## v11
+If every non-banker player busts, finish immediately without a banker turn or additional banker draws. Reveal the existing banker card and show that play was unnecessary. Otherwise settle surviving hands normally.
