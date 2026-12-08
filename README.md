@@ -26,3 +26,6 @@ Banker pays only winning players; losing bets are collected, never paid out. Fin
 
 ## v11
 If every non-banker player busts, finish immediately without a banker turn or additional banker draws. Reveal the existing banker card and show that play was unnecessary. Otherwise settle surviving hands normally.
+
+## v13
+Zero-dollar default and minimum. Players may draw or stop without wagering. After any player wins, the server starts the next shared round after eight seconds, preserving the results briefly. Other completed rounds retain manual next-round control.
