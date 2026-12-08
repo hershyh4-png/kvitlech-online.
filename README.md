@@ -8,3 +8,5 @@ V2: unlimited virtual funds, adjustable whole-dollar stakes ($1–$1 billion per
 V3: During your turn, enter a higher total stake and select Raise bet. Raises are locked when the hand ends; the next round uses your saved base bet.
 
 V4: Raising during a hand immediately draws one card in the same server action. No raise is accepted if the deck is empty. Normal draw and stay remain available without raising.
+
+V5: Host selects a human or computer banker between rounds. Human banker plays last, draws or stays, and receives the opposite of each player payout. Ordinary drawing never requires a raise.
