@@ -10,3 +10,10 @@ V3: During your turn, enter a higher total stake and select Raise bet. Raises ar
 V4: Raising during a hand immediately draws one card in the same server action. No raise is accepted if the deck is empty. Normal draw and stay remain available without raising.
 
 V5: Host selects a human or computer banker between rounds. Human banker plays last, draws or stays, and receives the opposite of each player payout. Ordinary drawing never requires a raise.
+
+V6: Draw card — keep same bet is the primary action. Optional raise controls are collapsed until selected. Ordinary draws never change the stake.
+
+## v7 balances
+Default opening virtual balance is $10,000 for each player and the computer banker. Host can change it before the first round. Wins and losses transfer the final stake between player and banker. Balances carry over between rounds, can be negative, and reset when the room/server expires. Human banker uses their own running balance.
+
+A player bust immediately ends their turn and transfers their final stake to the bank. Settlement skips already-paid busts.
