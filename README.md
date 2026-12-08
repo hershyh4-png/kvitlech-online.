@@ -1,1 +1,4 @@
-# kvitlech-online.
+# Kvitlech Online
+Upload package.json, server.js and index.html to the root of a GitHub repository. On Render create a Node Web Service connected to that repository. Build command: npm install. Start command: npm start. Free instance is sufficient for testing. Run locally with npm start and open http://localhost:3000.
+
+First edition: 1–8 human players share a computer banker, with private rooms and points only. Simplified rules inspired by https://www.pagat.com/banking/quitlok.html . Rooms are in memory and disappear after restart or two hours of inactivity. A disconnected player can reconnect in the same browser tab; no host transfer or abandonment recovery yet. No real-money features.
