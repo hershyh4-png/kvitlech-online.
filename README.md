@@ -29,3 +29,6 @@ If every non-banker player busts, finish immediately without a banker turn or ad
 
 ## v13
 Zero-dollar default and minimum. Players may draw or stop without wagering. After any player wins, the server starts the next shared round after eight seconds, preserving the results briefly. Other completed rounds retain manual next-round control.
+
+## v14
+Any 21 or existing special hand wins instantly. Banker draws are skipped when all players have already won instantly or busted. In mixed rounds the banker plays only for unresolved outcomes. Banker selection is in an inline gear settings panel, available to the host between rounds. Opening host settings pauses automatic advancement; closing resumes the eight-second countdown.
