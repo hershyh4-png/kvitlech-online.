@@ -36,3 +36,9 @@ Any 21 or existing special hand wins instantly. Banker draws are skipped when al
 
 ## v15 — Join games in progress
 Existing invite links work after the game starts. New arrivals occupy a seat (maximum eight total), spectate until the next round, and receive the configured starting balance. They are excluded from current-round settlement and automatically dealt in next round.
+
+## v16 — Skip player
+The human banker can skip the currently active non-banker player. A skipped player sits out the remainder of that round without a balance adjustment, is listed as Skipped, and automatically plays next round. Already settled hands cannot be skipped.
+
+## v17 — Change display name
+Every player, including the banker, can open Settings and save a new display name at any time. The authenticated session, cards, balance, bets and role are unchanged. Other players see the new name on their next state refresh; completed round summaries retain the names recorded at settlement. Names must be 1–24 characters.
