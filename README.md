@@ -48,3 +48,15 @@ Starting player rotates each round, excluding banker. Leave Game is in settings.
 
 ## v19
 Leave Game is a prominent button at the bottom of the main game screen, available to every player and banker, even during active rounds. Confirmation and existing departure rules remain unchanged.
+
+## v20
+The shared deck contains 48 cards, four of each number 1–12, shuffled in full at the start of every round.
+
+
+Visual update in v21: cards numbered 2 and 11 now render with a decorative inner crown border to match traditional framed Kvitlech cards.
+
+
+Visual update in v22: the special 2 and 11 cards now use a more traditional framed style with a full inner crown border around the number (top, bottom, left, and right crown accents).
+
+
+v23: traditional-style original ornamental cartouches on 2 and 11, inspired by historic printed Kvitlech cards. No game logic changes.
