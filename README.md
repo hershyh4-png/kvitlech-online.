@@ -32,3 +32,7 @@ Zero-dollar default and minimum. Players may draw or stop without wagering. Afte
 
 ## v14
 Any 21 or existing special hand wins instantly. Banker draws are skipped when all players have already won instantly or busted. In mixed rounds the banker plays only for unresolved outcomes. Banker selection is in an inline gear settings panel, available to the host between rounds. Opening host settings pauses automatic advancement; closing resumes the eight-second countdown.
+
+
+## v15 — Join games in progress
+Existing invite links work after the game starts. New arrivals occupy a seat (maximum eight total), spectate until the next round, and receive the configured starting balance. They are excluded from current-round settlement and automatically dealt in next round.
