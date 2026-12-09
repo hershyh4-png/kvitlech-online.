@@ -42,3 +42,9 @@ The human banker can skip the currently active non-banker player. A skipped play
 
 ## v17 — Change display name
 Every player, including the banker, can open Settings and save a new display name at any time. The authenticated session, cards, balance, bets and role are unchanged. Other players see the new name on their next state refresh; completed round summaries retain the names recorded at settlement. Names must be 1–24 characters.
+
+## v18
+Starting player rotates each round, excluding banker. Leave Game is in settings. Unresolved departing player hands are skipped without charge; if banker leaves, unresolved hands are skipped and the round closes. Settled outcomes remain.
+
+## v19
+Leave Game is a prominent button at the bottom of the main game screen, available to every player and banker, even during active rounds. Confirmation and existing departure rules remain unchanged.
